@@ -1,0 +1,29 @@
+:root{
+  --bg:#faf7ff;
+  --card:#ffffff;
+  --stroke:#e6d9fa;
+  --accent:#7e3ac2;
+  --accent-2:#b085e8;
+  --text:#221232;
+  --muted:#4b2b86;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:'Roboto',sans-serif;color:var(--text);background:var(--bg);line-height:1.6}
+.container{max-width:1100px;margin:0 auto;padding:0 16px}
+.site-header{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#fff;padding:14px 0}
+.brand{margin:0;font-size:1.6rem;font-weight:900;letter-spacing:.3px}
+.nav{display:flex;gap:16px;flex-wrap:wrap;margin-top:6px}
+.nav a{color:#fff;text-decoration:none;font-weight:700;opacity:.95}
+.nav a:hover{opacity:1;text-decoration:underline}
+.hero{padding:48px 0;background:radial-gradient(1000px 300px at 50% -50%, #f5edff, transparent)}
+.hero h2{margin:0 0 8px 0;color:#3a1a67;font-size:clamp(1.4rem,1.2rem + 1.2vw,2rem)}
+.hero p{max-width:780px}
+.cta-row{display:flex;gap:10px;margin-top:10px}
+.btn{display:inline-block;padding:10px 14px;border-radius:10px;font-weight:700;text-decoration:none}
+.btn.primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(126,58,194,.25)}
+.btn.ghost{background:#efe7fb;color:#432874;border:1px solid #decdf8}
+.card{background:var(--card);border:1.5px solid var(--stroke);border-radius:14px;padding:16px;box-shadow:0 10px 30px rgba(41,12,85,.06);margin:18px 0}
+.card h3,.card h4{margin-top:0;color:#5623a9}
+.slide{scroll-margin-top:80px}
+.downloads{padding-left:18px}
+.site-footer{padding:22px 0;color:#3e2a6f}
